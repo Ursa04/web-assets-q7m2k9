@@ -3,7 +3,7 @@ profile:
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 弗里蒙特|📊466.81GB|⏳3D
+  name: 弗里蒙特|📊466.55GB|⏳3D
   network: tcp
   port: 443
   reality-opts:
@@ -33,14 +33,14 @@ proxy-groups:
 - name: ♻️ 自动切换
   type: fallback
   proxies:
-  - 弗里蒙特|📊466.81GB|⏳3D
+  - 弗里蒙特|📊466.55GB|⏳3D
   - 芝加哥|📊497.2GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: PROXY
   proxies:
   - ♻️ 自动切换
-  - 弗里蒙特|📊466.81GB|⏳3D
+  - 弗里蒙特|📊466.55GB|⏳3D
   - 芝加哥|📊497.2GB
   - DIRECT
   type: select
