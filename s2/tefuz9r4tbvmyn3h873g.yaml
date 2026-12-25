@@ -17,7 +17,7 @@ proxies:
   uuid: 37b262b4-07ea-4451-8b84-147d2ffa1f39
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 芝加哥|📊499.3GB
+  name: 芝加哥|📊499.2GB
   network: tcp
   port: 443
   reality-opts:
@@ -34,14 +34,14 @@ proxy-groups:
   type: fallback
   proxies:
   - 弗里蒙特|📊500.00GB|⏳30D
-  - 芝加哥|📊499.3GB
+  - 芝加哥|📊499.2GB
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: PROXY
   proxies:
   - ♻️ 自动切换
   - 弗里蒙特|📊500.00GB|⏳30D
-  - 芝加哥|📊499.3GB
+  - 芝加哥|📊499.2GB
   - DIRECT
   type: select
 rule-providers:
